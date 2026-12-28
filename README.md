@@ -21,7 +21,7 @@ You can also open `index.html` directly in Chrome, but Live Server is recommende
 HTML5, CSS3, Bootstrap 5, JavaScript, Font Awesome, Google Fonts and Chart.js.
 
 ## Images and internet access
-The starter project loads illustrative photographs from Unsplash URLs and design libraries from CDNs. An internet connection is required for those external assets. For a fully offline submission, download properly licensed images into `images/` and update the image URLs to local paths. Replace any image that does not accurately depict the crop or region.
+All 16 photographs used on the site are stored locally in `images/` (sourced from Wikimedia Commons under open licences) so every page image loads offline as well as on Live Server. Their authors, licences, and source links are listed in the Image Credits section of `future.html`. External CDNs (Bootstrap 5, Font Awesome, Google Fonts, Chart.js) still require internet access.
 
 ## Accuracy notes
 - The timeline is a broad educational overview, not a district-by-district adoption record.
